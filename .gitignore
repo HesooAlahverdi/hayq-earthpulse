@@ -1,0 +1,46 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Data (keep directory placeholders, ignore contents)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/samples/*
+!data/samples/.gitkeep
+!data/samples/monitoring_sites.sample.geojson
+
+# Research source archives: redistribution licensing is unconfirmed for
+# these third-party PDFs/HTML/derived renders (see
+# docs/research/archive/README.md). Keep them local only -- never commit or
+# publish. Citation metadata (URLs, checksums, page numbers) lives in
+# tracked markdown/JSON instead, so nothing needed for review is lost.
+docs/research/archive/*
+!docs/research/archive/README.md
+
+# Local database backups (may contain real facility data in later
+# milestones) -- never commit, see infrastructure/backups/README.md.
+infrastructure/backups/*
+!infrastructure/backups/README.md
+
+# Docker / OS / IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

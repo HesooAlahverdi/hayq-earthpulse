@@ -1,0 +1,100 @@
+{
+  "candidate_file": "data/candidates/artsvanik.candidate.geojson",
+  "review_document": "docs/research/artsvanik-source-review.md",
+  "validated_at": "2026-08-22",
+  "validated_by": "Milestone 4B-1 (automated research + manual review)",
+  "database_impact": "none -- dry-run only, zero rows written, temporary data source deleted after this check",
+
+  "importer_dry_run": {
+    "command": "python -m app.cli.import_sites --file data/candidates/artsvanik.candidate.geojson --source-id <temporary-source-id> --dry-run",
+    "note": "The --source-id below (df5b4f92-c95e-42a2-aad6-442c01e6de0f) was a temporary data_sources row created solely to run this check, then deleted immediately afterward. It will not resolve to anything in the live database.",
+    "exit_code": 0,
+    "report": {
+      "file": "data/candidates/artsvanik.candidate.geojson",
+      "checksum": "8662720d3d731df4c49ff4ba6cbc3565180b053e719958598f1c9c90f705e652",
+      "source_id": "df5b4f92-c95e-42a2-aad6-442c01e6de0f",
+      "dry_run": true,
+      "batch_status": "imported",
+      "batch_errors": [],
+      "total_records": 1,
+      "accepted_records": 1,
+      "rejected_records": 0,
+      "import_batch_id": null,
+      "records": [
+        {
+          "index": 0,
+          "slug": "artsvanik-tailings-storage-facility",
+          "status": "accepted",
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    }
+  },
+
+  "coordinate_validation": {
+    "original_text": "Dam toe (approximate) 626094.00 m E, 4341351.00 m N, (UTM Zone 38S)",
+    "original_source": "Armenia: Strategic Mineral Sector Sustainability Assessment (The World Bank, 2016), p.115",
+    "interpretations_computed": 5,
+    "interpretations_rejected": 4,
+    "interpretation_selected": {
+      "epsg": "EPSG:32638",
+      "label": "WGS84 / UTM zone 38N",
+      "lon": 46.460532,
+      "lat": 39.212288,
+      "within_armenia_bounds": true,
+      "within_importer_wgs84_range": true
+    },
+    "rejection_summary": [
+      { "epsg": "EPSG:32738", "label": "WGS84 / UTM zone 38S (literal southern hemisphere)", "lat": -51.065497, "lon": 46.799586, "reason": "Southern Ocean -- not near any land" },
+      { "epsg": "EPSG:32637", "label": "WGS84 / UTM zone 37N", "lat": 39.2123, "lon": 40.4605, "reason": "Eastern Turkey -- not near Armenia" },
+      { "epsg": "EPSG:32639", "label": "WGS84 / UTM zone 39N", "lat": 39.2123, "lon": 52.4605, "reason": "Turkmenistan/Iran border -- not near Armenia" },
+      { "label": "Double false-northing sanity check", "lat": 51.028915, "lon": -136.798168, "reason": "North Pacific coast -- not near Armenia" }
+    ],
+    "independent_cross_checks": {
+      "provider": "OpenStreetMap via Nominatim (nominatim.openstreetmap.org)",
+      "license": "ODbL 1.0, Data (c) OpenStreetMap contributors",
+      "retrieved_at": "2026-08-22",
+      "method": "Direct HTTPS GET to the Nominatim /search endpoint, one query per named place, descriptive User-Agent, throttled to 1 request/second per Nominatim usage policy",
+      "checks": [
+        { "reference_point": "Kajaran", "distance_km": 27.23, "bearing_deg_to_candidate": 75, "source_claim": "roughly 27 km straight-line (ZCMC Sustainability Report 2024, pp.12-13)", "agreement": "close match (0.23 km)" },
+        { "reference_point": "Syunik village", "distance_km": 0.97, "bearing_deg_to_candidate": 328, "source_claim": "lies directly above the village of Syunik (Strategic Assessment, p.117)", "agreement": "close match" },
+        { "reference_point": "Kapan", "distance_km": 5.32, "bearing_deg_to_candidate": 90, "source_claim": "about 5 km northeast of Kapan (ZCMC Sustainability Report 2024, pp.120-121)", "agreement": "distance matches closely; bearing is E in this calculation vs. NE as described in source prose -- open item, see source review section 6" },
+        { "reference_point": "Artsvanik village", "distance_km": 5.60, "bearing_deg_to_candidate": 192, "source_claim": "facility named after but geographically distinct from the village", "agreement": "consistent" }
+      ]
+    },
+    "visual_cross_check": {
+      "method": "Rendered the archived source PDF's own page 115 (which embeds a labelled Google Earth image) locally via PyMuPDF; no live Google Maps/Earth query was performed",
+      "artifact": "docs/research/archive/strategic-assessment-p115-artsvanik-location-image.png",
+      "result": "Labels for the tailings pond, dam wall, decant discharge point, and the settlements Achanan and Syunik match the expected relative geography around the selected coordinate"
+    }
+  },
+
+  "field_level_claim_status": [
+    { "field": "name", "status": "supported", "sources": ["zcmc-sustainability-report-2024 pp.12-13", "strategic-mineral-sustainability-assessment p.114"] },
+    { "field": "site_type", "status": "supported", "note": "Classified as tailings_facility; directly matches all three primary sources" },
+    { "field": "operational_status", "status": "supported", "sources": ["strategic-mineral-sustainability-assessment p.87", "zcmc-tailings-facility-page"] },
+    { "field": "marz / municipality", "status": "supported", "sources": ["strategic-mineral-sustainability-assessment p.87 (Syunik)", "zcmc-tailings-facility-page (Kapan community)"] },
+    { "field": "coordinates", "status": "supported with documented uncertainty", "note": "Approximate dam-toe point per source; CRS ambiguity resolved and cross-checked, see coordinate_validation above; not a surveyed or verified benchmark" },
+    { "field": "commissioning_year", "status": "supported", "sources": ["zcmc-sustainability-report-2024 pp.120-121"], "note": "Single-source claim; not present in this file's importable properties (no database column for it yet) -- recorded in the candidate file's _candidate_metadata and in the source review document only" },
+    { "field": "capacity / stored_volume", "status": "supported but not imported", "note": "Two different reporting years give different figures (2014 vs 2024); both preserved with attribution in _candidate_metadata and the source review; deliberately not written to any importable property to avoid conflating them" },
+    { "field": "data_quality", "status": "provisional", "note": "Never set to verified. Per docs/verification-workflow.md, a site is only displayed as verified once a human reviewer sets verified_at on a monitoring_site_sources row against a trusted source_type -- not done in this milestone" }
+  ],
+
+  "outstanding_verification_requirements": [
+    "Resolve the Kapan bearing discrepancy (source says northeast, computed bearing is approximately east) against an authoritative reference point or the original site map",
+    "Obtain a surveyed coordinate or official facility boundary, rather than relying on a reprojected 'approximate dam toe' figure",
+    "Obtain a current (2025/2026) stored-volume or capacity figure if this candidate is later imported and displayed with volume data",
+    "Confirm licensing terms for the two archived PDF sources before any public redistribution of the archived copies",
+    "Have a second reviewer independently repeat the coordinate reprojection and cross-checks in docs/research/artsvanik-source-review.md section 3 before this candidate is treated as verified"
+  ],
+
+  "production_database_state": {
+    "confirmed_empty_before_and_after_this_review": true,
+    "monitoring_sites_row_count": 0,
+    "data_sources_row_count": 0,
+    "import_batches_row_count": 0,
+    "monitoring_site_sources_row_count": 0,
+    "temporary_data_source_deleted": true
+  }
+}

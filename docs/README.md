@@ -1,0 +1,10 @@
+# Documentation
+
+- [data-source-policy.md](data-source-policy.md) — the `data_sources` schema, the six source-type categories, and how provenance is normalized across tables.
+- [import-format.md](import-format.md) — the GeoJSON shape the CLI importer expects, and how to run it.
+- [verification-workflow.md](verification-workflow.md) — what "verified" means, and the rule that enforces it.
+- [research/artsvanik-source-review.md](research/artsvanik-source-review.md) — source review and coordinate verification for the first real candidate site (Artsvanik TSF). Research only — not yet imported.
+- [satellite-catalog.md](satellite-catalog.md) — satellite scene discovery and metadata catalog (Milestone 5A): STAC provider configuration/fallback, schema, the search-AOI-is-not-a-boundary disclaimer, and the CLI/API.
+- [scene-quality-assessment.md](scene-quality-assessment.md) — Sentinel-2 SCL scene quality assessment (Milestone 5B-1): Copernicus-to-Planetary-Computer matching, windowed COG reads, AOI cloud/shadow/snow statistics, the suitability screening rule, and token redaction.
+- [spectral-comparison.md](spectral-comparison.md) — exploratory spectral comparison (Milestones 5C-1 and 5C-2): the fixed before/after scene pair, multi-band windowed COG reads (including real Sentinel-2 15-bit bit-packed samples), circular-AOI-masked analysis grid, reflectance scaling from product metadata, SCL masking, NDVI/NDWI/MNDWI/NDMI/NBR, descriptive statistics only, captioned preview generation, and (5C-2) the reproduce-and-validate-before-persisting publication flow, durable artifact storage with path-traversal safety, the read-only API, and the dashboard's "Exploratory satellite comparison" section.
+- [deployment/free-cloudflare-pages.md](deployment/free-cloudflare-pages.md) — zero-cost static demo deployment (Milestone 6A-Free): the `ApiDataProvider`/`StaticSnapshotDataProvider` split, the frozen/sanitized Artsvanik snapshot, `npm run build:demo`, the pre-deployment security scanner, and Cloudflare Pages free-tier deployment steps (not yet performed).

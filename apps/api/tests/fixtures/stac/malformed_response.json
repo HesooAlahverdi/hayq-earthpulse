@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "malformed-item-missing-geometry-and-bbox",
+      "properties": {
+        "platform": "sentinel-2a"
+      }
+    }
+  ]
+}

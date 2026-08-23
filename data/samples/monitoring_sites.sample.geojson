@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "_comment": "SYNTHETIC SCHEMA EXAMPLE ONLY. Every feature here is fictional and does not describe a real place, facility, or organization. Do not insert this file into the database via the importer -- it exists to document the expected GeoJSON shape for python -m app.cli.import_sites. See docs/import-format.md.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [44.62, 40.55] },
+      "properties": {
+        "name": "SYNTHETIC EXAMPLE - River Monitoring Point",
+        "slug": "synthetic-example-river-monitoring-point",
+        "site_type": "river_segment",
+        "operational_status": "active",
+        "marz": "Example Marz",
+        "municipality": "Example Municipality",
+        "data_quality": "synthetic",
+        "source_name": "Synthetic Example Registry",
+        "source_url": "https://example.org/synthetic/river-point",
+        "is_demo": true,
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [45.1, 40.05] },
+      "properties": {
+        "name": "SYNTHETIC EXAMPLE - Tailings Facility",
+        "slug": "synthetic-example-tailings-facility",
+        "site_type": "tailings_facility",
+        "operational_status": "unknown",
+        "marz": "Example Marz",
+        "data_quality": "synthetic",
+        "is_demo": true,
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [42.0, 40.2] },
+      "properties": {
+        "name": "SYNTHETIC EXAMPLE - Landfill (deliberately outside Armenia, triggers a warning)",
+        "slug": "synthetic-example-landfill-border",
+        "site_type": "landfill",
+        "operational_status": "closed",
+        "marz": "Example Marz",
+        "data_quality": "synthetic",
+        "is_demo": true,
+        "synthetic": true
+      }
+    }
+  ]
+}

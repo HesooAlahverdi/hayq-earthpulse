@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /
+
+# HAYQ EarthPulse is a proof-of-concept environmental monitoring
+# prototype for Armenia. This is not a production service; the static
+# demo build (Milestone 6A-Free) is a single frozen snapshot for one
+# pilot site (Artsvanik), not live national monitoring. See
+# docs/deployment/free-cloudflare-pages.md.

@@ -1,0 +1,16 @@
+# Cloudflare Pages security headers (Milestone 6A-Free). Cloudflare Pages
+# reads this file from the deployed output directory and applies the rules
+# automatically -- no Worker or server config required. See
+# docs/deployment/free-cloudflare-pages.md and
+# https://developers.cloudflare.com/pages/configuration/headers/
+#
+# CSP allows only what this static build actually needs: same-origin
+# scripts/styles/data, the two public raster basemap tile hosts MapLibre
+# uses (lib/mapConfig.ts), and blob: for MapLibre's own web worker.
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=()
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: blob: https://basemaps.cartocdn.com https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self'; worker-src 'self' blob:; connect-src 'self' https://basemaps.cartocdn.com https://tile.openstreetmap.org; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'

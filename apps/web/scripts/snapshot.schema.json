@@ -1,0 +1,114 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hayq-earthpulse.local/demo/data/snapshot.schema.json",
+  "title": "HAYQ EarthPulse static demo snapshot (Milestone 6A-Free)",
+  "description": "Documents the shape of apps/web/public/demo/data/snapshot.json. Structural checks are enforced by scripts/validate-demo-snapshot.mjs; this file is the human-readable reference for that script and for anyone regenerating the snapshot.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "site",
+    "sources",
+    "scenes",
+    "sceneQualitySummary",
+    "spectralComparisonRun",
+    "spectralComparisonArtifacts"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "site": {
+      "type": "object",
+      "description": "One GeoJSON Feature -- the Artsvanik pilot site. Matches MonitoringSiteFeature in apps/web/lib/types.ts.",
+      "required": ["type", "id", "geometry", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "id": { "type": "string" },
+        "properties": {
+          "type": "object",
+          "required": ["name", "slug", "site_type", "data_quality", "supporting_source_count"],
+          "properties": {
+            "data_quality": { "enum": ["verified", "provisional", "synthetic"] }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "Exactly 2 approved source citations with public URLs.",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["data_source", "verified_at"],
+        "properties": {
+          "data_source": {
+            "type": "object",
+            "required": ["id", "name", "organization", "source_url"],
+            "properties": {
+              "source_url": { "type": "string", "format": "uri" }
+            }
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "description": "14 catalogued-scene metadata summaries. Never imagery -- metadata only.",
+      "minItems": 14,
+      "maxItems": 14,
+      "items": {
+        "type": "object",
+        "required": ["id", "provider", "collection", "acquisition_datetime"],
+        "properties": {
+          "asset_names": { "const": [], "description": "Always stripped -- provider-internal band list, unused by the UI." }
+        }
+      }
+    },
+    "sceneQualitySummary": {
+      "type": "object",
+      "required": ["monitoring_site_id", "assessments"],
+      "properties": {
+        "assessments": {
+          "type": "array",
+          "description": "3 quality-assessment summaries.",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "scl_asset_url": { "const": null, "description": "Always nulled -- raw provider COG location, unused by the UI." }
+            }
+          }
+        }
+      }
+    },
+    "spectralComparisonRun": {
+      "type": "object",
+      "description": "Exactly 1 completed spectral comparison run.",
+      "required": ["id", "status", "result_summary", "processing_parameters"],
+      "properties": {
+        "status": { "const": "completed" },
+        "processing_parameters": {
+          "type": "object",
+          "description": "Only the sub-keys the UI reads. band_asset_urls / matched_planetary_computer_items are never present.",
+          "not": { "required": ["band_asset_urls", "matched_planetary_computer_items"] }
+        }
+      }
+    },
+    "spectralComparisonArtifacts": {
+      "type": "array",
+      "description": "20 approved derived PNG artifacts. Each has an id-named PNG at apps/web/public/demo/artifacts/<id>.png with matching sha256 and file_size_bytes.",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["id", "artifact_type", "media_type", "sha256", "file_size_bytes"],
+        "properties": {
+          "media_type": { "const": "image/png" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    }
+  }
+}

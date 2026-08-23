@@ -1,0 +1,1161 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-23T19:10:56.069Z",
+  "site": {
+    "type": "Feature",
+    "id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        46.460532,
+        39.212288
+      ]
+    },
+    "properties": {
+      "name": "Artsvanik Tailings Storage Facility",
+      "slug": "artsvanik-tailings-storage-facility",
+      "site_type": "tailings_facility",
+      "operational_status": "active",
+      "marz": "Syunik",
+      "municipality": "Kapan",
+      "boundary": null,
+      "source_name": "Armenia: Strategic Mineral Sector Sustainability Assessment (The World Bank, 2016); ZCMC Sustainability Report 2024",
+      "source_url": "https://www.eiti.am/file_manager/Useful%20materials/StrategicEng.pdf",
+      "data_quality": "provisional",
+      "supporting_source_count": 2,
+      "last_verified_at": null,
+      "is_demo": false,
+      "created_at": "2026-08-22T15:02:13.542201Z",
+      "updated_at": "2026-08-22T15:02:13.542201Z"
+    }
+  },
+  "sources": [
+    {
+      "data_source": {
+        "id": "8c588db8-663f-49f8-a5b0-89ebdf6ab71d",
+        "name": "Armenia: Strategic Mineral Sector Sustainability Assessment",
+        "organization": "The World Bank",
+        "source_url": "https://www.eiti.am/file_manager/Useful%20materials/StrategicEng.pdf",
+        "license_name": null,
+        "license_url": null,
+        "retrieved_at": "2026-08-22T00:00:00Z",
+        "publication_date": "2016-04-01",
+        "source_type": "international_organization",
+        "geographic_scope": "Armenia (national)",
+        "notes": "Prepared by Swedish Geological AB with SLR Consultants Ltd., AVAG Solutions Ltd., AUA Center for Responsible Mining, and AUA Turpanjian Center for Policy Analysis, for The World Bank (Energy & Extractives), in the context of Armenia's extractive-sector governance work associated with EITI Armenia, which distributes it publicly. ISBN 978-9939-831-95-4. No explicit open-content license was found on the pages reviewed; license fields are left null rather than assumed -- see docs/research/artsvanik-source-review.md section 7 and docs/research/archive/README.md. Publication date recorded as 2016-04-01; the source states only 'April, 2016', not an exact day.",
+        "checksum": "1efacfea84fa28eb121fe5abde31ba9325a3bde8d1a101be913c67367cb6e680",
+        "created_at": "2026-08-22T15:02:13.497701Z",
+        "updated_at": "2026-08-22T15:02:13.497701Z"
+      },
+      "source_record_id": "pp. 114-119 (ARTSVANIK TSF profile)",
+      "evidence_url": "https://www.eiti.am/file_manager/Useful%20materials/StrategicEng.pdf",
+      "verification_notes": "Coordinate source. Original text (p.115): 'Dam toe (approximate) 626094.00 m E, 4341351.00 m N, (UTM Zone 38S)'. This point represents the dam toe only -- not the facility centroid or boundary. 'UTM Zone 38S' was interpreted as UTM zone 38 with the MGRS latitude-band letter S (32N-40N, which covers Armenia), not a southern-hemisphere flag; converted via EPSG:32638 (WGS84 / UTM zone 38N) to 46.460532 E, 39.212288 N. A literal southern-hemisphere reading (EPSG:32738) was computed and rejected -- it lands in the Southern Ocean. Cross-checked against independent OpenStreetMap reference points (Kajaran: 27.23 km, matching the source's own 'roughly 27 km'; Syunik village: 0.97 km, matching 'lies directly above the village of Syunik') and against the source's own embedded Google Earth image on the same page. Facility profile: pp.114-119. Full methodology: docs/research/artsvanik-source-review.md section 3. Not verified by a human reviewer -- data_quality remains provisional.",
+      "verified_at": null
+    },
+    {
+      "data_source": {
+        "id": "36cd92b7-2b39-4313-9544-b290e589fe0d",
+        "name": "Sustainability Report 2024",
+        "organization": "Zangezur Copper Molybdenum Combine CJSC",
+        "source_url": "https://www.zcmc.am/upload/iblock/4fd/egp4n70vh2z522dgh1qc4zp6vpx5qga0/Sustainability_report_2024_eng.pdf",
+        "license_name": null,
+        "license_url": null,
+        "retrieved_at": "2026-08-22T00:00:00Z",
+        "publication_date": "2024-01-01",
+        "source_type": "company_disclosure",
+        "geographic_scope": "Armenia (Syunik marz -- ZCMC operations)",
+        "notes": "Corporate sustainability report, published by the operator itself (ZCMC). No explicit open-content license was found on the pages reviewed; license fields are left null rather than assumed -- see docs/research/artsvanik-source-review.md section 7 and docs/research/archive/README.md. Publication date recorded as 2024-01-01; the source identifies only the reporting year 2024, not an exact publication day.",
+        "checksum": "22fad3a5e411552b451aaf8a6d0304967004bf43616142619e60b200fa084d13",
+        "created_at": "2026-08-22T15:02:13.497701Z",
+        "updated_at": "2026-08-22T15:02:13.497701Z"
+      },
+      "source_record_id": "pp. 12-13, 120-121",
+      "evidence_url": "https://www.zcmc.am/upload/iblock/4fd/egp4n70vh2z522dgh1qc4zp6vpx5qga0/Sustainability_report_2024_eng.pdf",
+      "verification_notes": "Corroborating operational detail, independent of the coordinate source. Confirms operator (ZCMC), commissioning year ('this facility has been in operation since 1977'), and location description ('about 5 kilometers northeast of Kapan, in the lower gorge of the Artsvanik River'). The 'roughly 27 kilometers straight-line' distance from the Kajaran processing plant was used as an independent cross-check for the coordinate registered against the other source. Does not itself provide facility coordinates. See pp.12-13 and pp.120-121. Full citation detail: docs/research/artsvanik-source-review.md. Not verified by a human reviewer -- data_quality remains provisional.",
+      "verified_at": null
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a794fd39-f6ca-4064-a870-18c6512d428f",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2B_MSIL2A_20260818T074609_N0512_R135_T38SPJ_20260818T095636",
+      "platform": "sentinel-2b",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-18T07:46:09.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.751475160355575,
+        46.73833846575341,
+        39.744399896499196
+      ],
+      "cloud_cover": 2.28,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260818T074609_N0512_R135_T38SPJ_20260818T095636",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "2a3f7ba40d7e24198569b186108665bea955cbb98101bffdc286028e88eb2134",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "ecadf7d5-b46a-44a3-b205-cb3f49885024",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2A_MSIL2A_20260815T075811_N0512_R135_T38SPJ_20260815T103254",
+      "platform": "sentinel-2a",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-15T07:58:11.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.751574263809445,
+        46.73203968213901,
+        39.744399896499196
+      ],
+      "cloud_cover": 23.83,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260815T075811_N0512_R135_T38SPJ_20260815T103254",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "2c8e66e376259a47fe7f386beb8bc755802626437e596f721ac29c44d190d4a4",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "eb6c6d7a-d89a-48ab-a516-274681516659",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2B_MSIL2A_20260815T073609_N0512_R092_T38SPJ_20260815T095346",
+      "platform": "sentinel-2b",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-15T07:36:09.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 25.93,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260815T073609_N0512_R092_T38SPJ_20260815T095346",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "3135b982a6ad7735814dbd99a4af778e03dc6f69f1378d090711557454696abc",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "4144ab16-7703-428f-b422-a51b930db4a7",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2A_MSIL2A_20260812T074031_N0512_R092_T38SPJ_20260812T111857",
+      "platform": "sentinel-2a",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-12T07:40:31.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 28.01,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260812T074031_N0512_R092_T38SPJ_20260812T111857",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "55281d486a6767020cfe6b1bd6735dd1ed691a67172e9d5f03117c73549d01fe",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "549e8fb3-6a28-4050-9f5a-8b9d3a2782f5",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2C_MSIL2A_20260810T073611_N0512_R092_T38SPJ_20260810T110816",
+      "platform": "sentinel-2c",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-10T07:36:11.025000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 25.78,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260810T073611_N0512_R092_T38SPJ_20260810T110816",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "a80f9dc762f590ea76d315b5ef5f14df808fd3c7cd1bab62f1d4a8b607f7cf5e",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "b5a30dfb-cac6-4379-8f2a-000b2e1980d6",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2B_MSIL2A_20260808T074609_N0512_R135_T38SPJ_20260808T094644",
+      "platform": "sentinel-2b",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-08T07:46:09.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.751575320960306,
+        46.731712670979384,
+        39.744399896499196
+      ],
+      "cloud_cover": 0.02,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260808T074609_N0512_R135_T38SPJ_20260808T094644",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "3bbc70c2e4d8e9ab4b11e1715a6ea8cc4449e96dfba366c8186b65519415b8f6",
+      "suitable_for_analysis": true
+    },
+    {
+      "id": "dba9772d-fd44-4f4e-9855-c4f631076384",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2A_MSIL2A_20260805T075021_N0512_R135_T38SPJ_20260805T131115",
+      "platform": "sentinel-2a",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-05T07:50:21.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.75164166541172,
+        46.727800644867244,
+        39.744399896499196
+      ],
+      "cloud_cover": 4.81,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260805T075021_N0512_R135_T38SPJ_20260805T131115",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "9864ceb18927941219eb8ce513ef6d003835023c5bb00f254374aa7368e07ce8",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "14e3dd23-fb81-456b-b6f0-70faf263513b",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2B_MSIL2A_20260805T073609_N0512_R092_T38SPJ_20260805T095433",
+      "platform": "sentinel-2b",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-05T07:36:09.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 10.98,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260805T073609_N0512_R092_T38SPJ_20260805T095433",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "05f668b2e7361113b69d24350f068f9f41f60da7fa23f44da3cf886494fe198e",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "3283be11-d5bf-4be2-80c8-af41723d4379",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2C_MSIL2A_20260803T074611_N0512_R135_T38SPJ_20260803T112056",
+      "platform": "sentinel-2c",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-08-03T07:46:11.025000Z",
+      "bbox": [
+        46.15087221961667,
+        38.75173254982642,
+        46.72357418827818,
+        39.744399896499196
+      ],
+      "cloud_cover": 0.56,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260803T074611_N0512_R135_T38SPJ_20260803T112056",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "3a337c13b3a632437fc3328248a8a5957086942a11c4c6e7e93126eb920c226a",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "5273c37f-51d2-4003-9d6b-4d3fe1a95bdf",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2C_MSIL2A_20260731T073611_N0512_R092_T38SPJ_20260731T104812",
+      "platform": "sentinel-2c",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-07-31T07:36:11.025000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 20.26,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260731T073611_N0512_R092_T38SPJ_20260731T104812",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "98ecd08652c52322acd3804aff62dfa246cb9f1b5303904892140c71bf4aa9d5",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "7c527cd1-0b3f-4d44-a27d-cd80b5323b4d",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2A_MSIL2A_20260726T075811_N0512_R135_T38SPJ_20260726T123207",
+      "platform": "sentinel-2a",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-07-26T07:58:11.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.75164328269928,
+        46.727369916132545,
+        39.744399896499196
+      ],
+      "cloud_cover": 0.39,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260726T075811_N0512_R135_T38SPJ_20260726T123207",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "8de20da6ae1dd21a1ecc58271e513f78f2eb518fa64eacf7ac8244aa4998e5c0",
+      "suitable_for_analysis": true
+    },
+    {
+      "id": "712056c2-c1dd-496a-8a20-c4e9c3a0e889",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2B_MSIL2A_20260726T073619_N0512_R092_T38SPJ_20260726T095434",
+      "platform": "sentinel-2b",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-07-26T07:36:19.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 0.13,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260726T073619_N0512_R092_T38SPJ_20260726T095434",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "95026014f63cf8f862b31ba51ce0edbfe785ea2d2f2607449ec03a1ad13e50cd",
+      "suitable_for_analysis": true
+    },
+    {
+      "id": "6d02f2b7-bac9-4a15-9193-db259d4d9206",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2C_MSIL2A_20260724T074611_N0512_R135_T38SPJ_20260724T105608",
+      "platform": "sentinel-2c",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-07-24T07:46:11.025000Z",
+      "bbox": [
+        46.15087221961667,
+        38.75173961298234,
+        46.72207448029829,
+        39.744399896499196
+      ],
+      "cloud_cover": 5.43,
+      "orbit_direction": "descending",
+      "relative_orbit": 135,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260724T074611_N0512_R135_T38SPJ_20260724T105608",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "4d3e584b611fd942da06ce548a0c1802fc851929ad179a257944bd9eddd9f37f",
+      "suitable_for_analysis": null
+    },
+    {
+      "id": "dc1d2ddd-488f-4e0f-b40a-ec21dd9a4bf8",
+      "provider": "copernicus",
+      "collection": "sentinel-2-l2a",
+      "external_item_id": "S2A_MSIL2A_20260723T074031_N0512_R092_T38SPJ_20260723T112118",
+      "platform": "sentinel-2a",
+      "constellation": "sentinel-2",
+      "acquisition_datetime": "2026-07-23T07:40:31.024000Z",
+      "bbox": [
+        46.15087221961667,
+        38.73593643111066,
+        47.44788497606292,
+        39.744399896499196
+      ],
+      "cloud_cover": 1.49,
+      "orbit_direction": "descending",
+      "relative_orbit": 92,
+      "processing_level": "L2",
+      "asset_names": [],
+      "source_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260723T074031_N0512_R092_T38SPJ_20260723T112118",
+      "discovered_at": "2026-08-22T16:53:10.156190Z",
+      "checksum": "aaf54a2388b5d031027232e44b98558a2dfeb94687bec6e927080dcbad016020",
+      "suitable_for_analysis": null
+    }
+  ],
+  "sceneQualitySummary": {
+    "monitoring_site_id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+    "aoi_label": "5.0km search AOI around site point (not a facility boundary)",
+    "total_catalogued_scenes": 14,
+    "assessed_scene_count": 3,
+    "technically_suitable_count": 3,
+    "unassessed_scene_count": 11,
+    "failed_count": 0,
+    "latest_assessed_acquisition": "2026-08-08T07:46:09.024000Z",
+    "best_scene_id": "7c527cd1-0b3f-4d44-a27d-cd80b5323b4d",
+    "best_clear_observation_fraction": 1,
+    "assessments": [
+      {
+        "id": "136c1fa9-d3a7-4c06-911b-84b76ef4255d",
+        "monitoring_site_id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+        "satellite_scene_id": "7c527cd1-0b3f-4d44-a27d-cd80b5323b4d",
+        "assessment_type": "sentinel2_scl_aoi_cloud_obstruction",
+        "algorithm_name": "Sen2Cor Scene Classification (SCL)",
+        "algorithm_version": "05.12",
+        "aoi_label": "5.0km search AOI around site point (not a facility boundary)",
+        "source_provider": "planetary_computer",
+        "matched_provider_item_id": "S2A_MSIL2A_20260726T075811_R135_T38SPJ_20260726T123207",
+        "match_method": "acquisition_datetime+mgrs_tile+platform+spatial_intersection",
+        "match_confidence": "unambiguous",
+        "scl_asset_url": null,
+        "total_pixels": 196261,
+        "valid_pixels": 196261,
+        "class_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 995,
+          "3": 0,
+          "4": 138070,
+          "5": 54203,
+          "6": 2575,
+          "7": 418,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0
+        },
+        "no_data_fraction": 0,
+        "cloud_shadow_fraction": 0,
+        "medium_cloud_fraction": 0,
+        "high_cloud_fraction": 0,
+        "cirrus_fraction": 0,
+        "snow_ice_fraction": 0,
+        "combined_obstructed_fraction": 0,
+        "clear_observation_fraction": 1,
+        "bytes_read": 99159,
+        "status": "completed",
+        "error_message": null,
+        "assessed_at": "2026-08-22T20:52:37.714173Z"
+      },
+      {
+        "id": "291c716b-1e83-406f-8a78-ac33e4ce207e",
+        "monitoring_site_id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+        "satellite_scene_id": "712056c2-c1dd-496a-8a20-c4e9c3a0e889",
+        "assessment_type": "sentinel2_scl_aoi_cloud_obstruction",
+        "algorithm_name": "Sen2Cor Scene Classification (SCL)",
+        "algorithm_version": "05.12",
+        "aoi_label": "5.0km search AOI around site point (not a facility boundary)",
+        "source_provider": "planetary_computer",
+        "matched_provider_item_id": "S2B_MSIL2A_20260726T073619_R092_T38SPJ_20260726T095434",
+        "match_method": "acquisition_datetime+mgrs_tile+platform+spatial_intersection",
+        "match_confidence": "unambiguous",
+        "scl_asset_url": null,
+        "total_pixels": 196261,
+        "valid_pixels": 196261,
+        "class_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 1038,
+          "3": 0,
+          "4": 134063,
+          "5": 57974,
+          "6": 2803,
+          "7": 383,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0
+        },
+        "no_data_fraction": 0,
+        "cloud_shadow_fraction": 0,
+        "medium_cloud_fraction": 0,
+        "high_cloud_fraction": 0,
+        "cirrus_fraction": 0,
+        "snow_ice_fraction": 0,
+        "combined_obstructed_fraction": 0,
+        "clear_observation_fraction": 1,
+        "bytes_read": 122693,
+        "status": "completed",
+        "error_message": null,
+        "assessed_at": "2026-08-22T20:52:37.707265Z"
+      },
+      {
+        "id": "ae6dee27-4a49-4377-a680-882bfa87216e",
+        "monitoring_site_id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+        "satellite_scene_id": "b5a30dfb-cac6-4379-8f2a-000b2e1980d6",
+        "assessment_type": "sentinel2_scl_aoi_cloud_obstruction",
+        "algorithm_name": "Sen2Cor Scene Classification (SCL)",
+        "algorithm_version": "05.12",
+        "aoi_label": "5.0km search AOI around site point (not a facility boundary)",
+        "source_provider": "planetary_computer",
+        "matched_provider_item_id": "S2B_MSIL2A_20260808T074609_R135_T38SPJ_20260808T094644",
+        "match_method": "acquisition_datetime+mgrs_tile+platform+spatial_intersection",
+        "match_confidence": "unambiguous",
+        "scl_asset_url": null,
+        "total_pixels": 196261,
+        "valid_pixels": 196261,
+        "class_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 822,
+          "3": 0,
+          "4": 118527,
+          "5": 74265,
+          "6": 2243,
+          "7": 404,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0
+        },
+        "no_data_fraction": 0,
+        "cloud_shadow_fraction": 0,
+        "medium_cloud_fraction": 0,
+        "high_cloud_fraction": 0,
+        "cirrus_fraction": 0,
+        "snow_ice_fraction": 0,
+        "combined_obstructed_fraction": 0,
+        "clear_observation_fraction": 1,
+        "bytes_read": 105970,
+        "status": "completed",
+        "error_message": null,
+        "assessed_at": "2026-08-22T20:52:37.695793Z"
+      }
+    ]
+  },
+  "spectralComparisonRun": {
+    "id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+    "monitoring_site_id": "f8d8be27-b5d3-4ae0-93e1-22b11cc75b49",
+    "before_scene_id": "7c527cd1-0b3f-4d44-a27d-cd80b5323b4d",
+    "after_scene_id": "b5a30dfb-cac6-4379-8f2a-000b2e1980d6",
+    "control_scene_id": null,
+    "algorithm_name": "Sentinel-2 L2A NDVI/NDWI/MNDWI/NDMI/NBR exploratory spectral comparison",
+    "algorithm_version": "5C-1.0",
+    "aoi_label": "5.0km search AOI around site point (not a facility boundary)",
+    "target_resolution_m": 20,
+    "mask_definition": {
+      "cirrus": [
+        10
+      ],
+      "no_data": [
+        0
+      ],
+      "snow_ice": [
+        11
+      ],
+      "high_cloud": [
+        9
+      ],
+      "cloud_shadow": [
+        3
+      ],
+      "medium_cloud": [
+        8
+      ],
+      "saturated_defective": [
+        1
+      ]
+    },
+    "band_definitions": {
+      "B02": {
+        "description": "blue",
+        "resample_method": "bilinear",
+        "native_resolution_m": 10
+      },
+      "B03": {
+        "description": "green",
+        "resample_method": "bilinear",
+        "native_resolution_m": 10
+      },
+      "B04": {
+        "description": "red",
+        "resample_method": "bilinear",
+        "native_resolution_m": 10
+      },
+      "B08": {
+        "description": "near infrared",
+        "resample_method": "bilinear",
+        "native_resolution_m": 10
+      },
+      "B11": {
+        "description": "SWIR1",
+        "resample_method": "bilinear",
+        "native_resolution_m": 20
+      },
+      "B12": {
+        "description": "SWIR2",
+        "resample_method": "bilinear",
+        "native_resolution_m": 20
+      },
+      "SCL": {
+        "description": "scene classification layer",
+        "resample_method": "nearest",
+        "native_resolution_m": 20
+      }
+    },
+    "processing_parameters": {
+      "target_crs": "EPSG:32638",
+      "aoi_pixel_inclusion_rule": "pixel_center_within_aoi_polygon",
+      "source_crs": {
+        "after": "EPSG:32638",
+        "before": "EPSG:32638"
+      },
+      "grid": {
+        "width": 501,
+        "extent": {
+          "maxx": 631100,
+          "maxy": 4346360,
+          "minx": 621080,
+          "miny": 4336340
+        },
+        "height": 501,
+        "origin": {
+          "x": 621080,
+          "y": 4346360
+        },
+        "target_crs": "EPSG:32638",
+        "resolution_m": 20
+      },
+      "reflectance_scaling": {
+        "after": {
+          "B02": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B03": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B04": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B08": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B11": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B12": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          }
+        },
+        "before": {
+          "B02": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B03": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B04": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B08": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B11": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          },
+          "B12": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source": "baseline_derived_offset"
+          }
+        }
+      }
+    },
+    "status": "completed",
+    "result_summary": {
+      "indices": {
+        "NBR": {
+          "name": "NBR",
+          "after": {
+            "p5": 0.02412998666181645,
+            "p25": 0.14274028629856858,
+            "p75": 0.47540250447227184,
+            "p95": 0.600357222594329,
+            "std": 0.19271269334675425,
+            "mean": 0.30528978878511814,
+            "median": 0.2934028772854932,
+            "valid_pixel_count": 196261
+          },
+          "label": "observed spectral differences within the exploratory search AOI",
+          "before": {
+            "p5": 0.0584638899503249,
+            "p25": 0.19857076688943295,
+            "p75": 0.5420261276805521,
+            "p95": 0.6416869989543396,
+            "std": 0.19889603008598972,
+            "mean": 0.3638112720990242,
+            "median": 0.3665356613620257,
+            "valid_pixel_count": 196261
+          },
+          "formula": "(B08 - B12) / (B08 + B12)",
+          "median_difference": -0.07313278407653251,
+          "robust_effect_size": -0.2941524063557632,
+          "range_validation_after": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8247375627567322,
+            "out_of_range_count": 0
+          },
+          "range_validation_before": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8887465690759379,
+            "out_of_range_count": 0
+          },
+          "denominator_zero_count_after": 0,
+          "denominator_zero_count_before": 0
+        },
+        "NDMI": {
+          "name": "NDMI",
+          "after": {
+            "p5": -0.1297515396050117,
+            "p25": -0.04976924036422593,
+            "p75": 0.19125845536311603,
+            "p95": 0.2908477625365415,
+            "std": 0.14133387654979196,
+            "mean": 0.070537678305243,
+            "median": 0.056055502488562683,
+            "valid_pixel_count": 196261
+          },
+          "label": "observed spectral differences within the exploratory search AOI",
+          "before": {
+            "p5": -0.1085450346420324,
+            "p25": -0.014166854058916059,
+            "p75": 0.23994166595178867,
+            "p95": 0.3258246178600161,
+            "std": 0.1510191882473453,
+            "mean": 0.11313140064175016,
+            "median": 0.10899344848123887,
+            "valid_pixel_count": 196261
+          },
+          "formula": "(B08 - B11) / (B08 + B11)",
+          "median_difference": -0.05293794599267619,
+          "robust_effect_size": -0.2925512896975321,
+          "range_validation_after": {
+            "checked_count": 196261,
+            "max_abs_value": 0.7467913856863173,
+            "out_of_range_count": 0
+          },
+          "range_validation_before": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8331716779825413,
+            "out_of_range_count": 0
+          },
+          "denominator_zero_count_after": 0,
+          "denominator_zero_count_before": 0
+        },
+        "NDVI": {
+          "name": "NDVI",
+          "after": {
+            "p5": 0.02185400806090479,
+            "p25": 0.324693465776812,
+            "p75": 0.7142218246869411,
+            "p95": 0.8157318287421175,
+            "std": 0.2462862171843043,
+            "mean": 0.4941165518409494,
+            "median": 0.5006039457790901,
+            "valid_pixel_count": 196261
+          },
+          "label": "observed spectral differences within the exploratory search AOI",
+          "before": {
+            "p5": 0.022487379531895335,
+            "p25": 0.38152896486229826,
+            "p75": 0.7620739173153958,
+            "p95": 0.8415117719950435,
+            "std": 0.2523857350320257,
+            "mean": 0.5413029905965616,
+            "median": 0.5709147252504011,
+            "valid_pixel_count": 196261
+          },
+          "formula": "(B08 - B04) / (B08 + B04)",
+          "median_difference": -0.07031077947131104,
+          "robust_effect_size": -0.24794162639233672,
+          "range_validation_after": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8990889466173941,
+            "out_of_range_count": 0
+          },
+          "range_validation_before": {
+            "checked_count": 196261,
+            "max_abs_value": 0.9073923639317628,
+            "out_of_range_count": 0
+          },
+          "denominator_zero_count_after": 0,
+          "denominator_zero_count_before": 0
+        },
+        "NDWI": {
+          "name": "NDWI",
+          "after": {
+            "p5": -0.721580547112462,
+            "p25": -0.6565984188120819,
+            "p75": -0.43051824674048345,
+            "p95": -0.07394682594217465,
+            "std": 0.20100452963773607,
+            "mean": -0.5099080764729887,
+            "median": -0.5403087478559176,
+            "valid_pixel_count": 196261
+          },
+          "label": "observed spectral differences within the exploratory search AOI",
+          "before": {
+            "p5": -0.7441780429046692,
+            "p25": -0.6842789086184495,
+            "p75": -0.4550918196994992,
+            "p95": -0.07555864707416744,
+            "std": 0.20877535270388306,
+            "mean": -0.5341354439708823,
+            "median": -0.5726655745377954,
+            "valid_pixel_count": 196261
+          },
+          "formula": "(B03 - B08) / (B03 + B08)",
+          "median_difference": 0.03235682668187778,
+          "robust_effect_size": 0.19215433200386048,
+          "range_validation_after": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8489571899012073,
+            "out_of_range_count": 0
+          },
+          "range_validation_before": {
+            "checked_count": 196261,
+            "max_abs_value": 0.8388568563549763,
+            "out_of_range_count": 0
+          },
+          "denominator_zero_count_after": 0,
+          "denominator_zero_count_before": 0
+        },
+        "MNDWI": {
+          "name": "MNDWI",
+          "after": {
+            "p5": -0.5802707930367504,
+            "p25": -0.5466942862074917,
+            "p75": -0.47193515704154,
+            "p95": -0.12511593849157923,
+            "std": 0.1824926335078334,
+            "mean": -0.4664952832005287,
+            "median": -0.5201943516550257,
+            "valid_pixel_count": 196261
+          },
+          "label": "observed spectral differences within the exploratory search AOI",
+          "before": {
+            "p5": -0.5793848711554447,
+            "p25": -0.5468157316829707,
+            "p75": -0.4731563931875163,
+            "p95": -0.12827446341051202,
+            "std": 0.204111371030618,
+            "mean": -0.4617207566348811,
+            "median": -0.5212274690898256,
+            "valid_pixel_count": 196261
+          },
+          "formula": "(B03 - B11) / (B03 + B11)",
+          "median_difference": 0.0010331174347999461,
+          "robust_effect_size": 0.021591515175018828,
+          "range_validation_after": {
+            "checked_count": 196261,
+            "max_abs_value": 0.7784443111377726,
+            "out_of_range_count": 0
+          },
+          "range_validation_before": {
+            "checked_count": 196261,
+            "max_abs_value": 0.851364428101413,
+            "out_of_range_count": 0
+          },
+          "denominator_zero_count_after": 0,
+          "denominator_zero_count_before": 0
+        }
+      },
+      "aoi_disclaimer": "Exploratory search AOI — not the facility boundary, impact zone, or risk zone.",
+      "valid_pixel_stats": {
+        "after_valid_count": 196261,
+        "before_valid_count": 196261,
+        "square_grid_pixel_count": 251001,
+        "circular_aoi_pixel_count": 196261,
+        "intersection_valid_count": 196261
+      },
+      "scientific_limitations": [
+        "SCL is Sen2Cor's own algorithmic cloud/shadow/snow classification, not ground truth.",
+        "Before/after statistics compare each date's own valid-pixel population independently (median/percentiles/effect size), not spatially paired per-pixel values, except in the difference preview images.",
+        "The AOI is a search circle around the site's registered point, not the facility's actual footprint or boundary.",
+        "No atmospheric or BRDF adjustment is applied beyond what the Sentinel-2 L2A product itself already includes.",
+        "The robust effect size is an exploratory descriptive measure, not a statistical significance test."
+      ],
+      "after_acquisition_datetime": "2026-08-08T07:46:09.024000+00:00",
+      "before_acquisition_datetime": "2026-07-26T07:58:11.024000+00:00",
+      "no_environmental_conclusion_disclaimer": "These results do not establish pollution, leakage, structural instability, environmental damage, or safety conditions."
+    },
+    "bytes_read": 32877366,
+    "started_at": "2026-08-23T13:03:28.181398Z",
+    "completed_at": "2026-08-23T13:14:07.241030Z",
+    "error_message": null
+  },
+  "spectralComparisonArtifacts": [
+    {
+      "id": "2ff6831a-b215-449f-8c3a-e0cff44612d7",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "after_false_color",
+      "media_type": "image/png",
+      "sha256": "21ddd17f6b9fa94380a5d58b231f53eb5637ad6f7f689ad2d810201cb34f6e7d",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 605076,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "b0450b25-6c4a-43a3-83ff-a439dc64739e",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "after_rgb",
+      "media_type": "image/png",
+      "sha256": "e6ae9b573fb523241e1eb3f79fcd00703317550fedefe30798b0c7da7ea11224",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 588279,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "226c73f3-162c-4fd4-a96d-fc711f06e69c",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "before_false_color",
+      "media_type": "image/png",
+      "sha256": "f6da45605cb33b13ab9d7ab4c90d4a26bfa8a85929265d91bfa34c10411c487a",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 586996,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "16944cd4-0490-4bfa-ba96-771cb9ac2e1d",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "before_rgb",
+      "media_type": "image/png",
+      "sha256": "70cc05f6d574af0b2a07accd49f88fd35a428cd6b31169b25ac8f8abdb847077",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 560020,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "10017562-34a0-4ec3-81cd-1ed5c80ef4bb",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_mndwi_after",
+      "media_type": "image/png",
+      "sha256": "0cbf882c4e353f0a216de44871464b95248a8c190169f79794973f3b724475d2",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 235508,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "2c8585b3-6d1b-4b41-a882-f90181a21234",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_mndwi_before",
+      "media_type": "image/png",
+      "sha256": "dcbe518db6f1407e34390934b8e2ec704c0103c8b77d57ef991cc3a80ff371de",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 233994,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "9725517f-51d2-43cf-a96e-25c24b6103b6",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_mndwi_difference",
+      "media_type": "image/png",
+      "sha256": "a6c2af21cbc59856ae0c39c07c8c599c12c3e385ef744ded297e99cfcf8c908b",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 313682,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "cbc1a5cb-9e94-4f39-97e4-1dbef0efcdc1",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_nbr_after",
+      "media_type": "image/png",
+      "sha256": "e45cc7d4b28f66c3e2ebf852ed019236740487921371938b9b6a089adfb05318",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 281632,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "9195ec62-3799-4706-93b2-bdc5c5ccb595",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_nbr_before",
+      "media_type": "image/png",
+      "sha256": "b7b55382ce7169a289790907f41477fe1d3e87de0d1de945a54977e78e18a15d",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 270618,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "e62b4576-4b7e-4cc6-904d-ef9058751912",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_nbr_difference",
+      "media_type": "image/png",
+      "sha256": "4e1625fa509f6e0101cb04697c78e20bafb29280f23a1abe34aaf833ee8869a2",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 284370,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "c9a431e8-7e5e-417d-9bce-14225c5b65ee",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndmi_after",
+      "media_type": "image/png",
+      "sha256": "c9a135cc4482773ed684aa7e03e58e3a73de3894a6d65a49560f8de572dd96b6",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 303010,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "c4eaaeb1-1272-4a7a-b999-c3fc0fed2f9a",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndmi_before",
+      "media_type": "image/png",
+      "sha256": "ed6aa5c1c2b2b3a786373d065d01fb3a4ab379c64f38e8c1f9acac885f542b92",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 295356,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "12fd9152-60cb-4652-95fc-bb6671bed708",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndmi_difference",
+      "media_type": "image/png",
+      "sha256": "beb86527a08e6ebdf82cfdd97c63ca30804125310ea0a45b5c6f14e6be93d9c8",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 286517,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "2c6d131b-cc3e-4a3d-96ef-6ac5ce5f3ee9",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndvi_after",
+      "media_type": "image/png",
+      "sha256": "772b81714d91b650fe72378c017eba0d45fd3ef442d7cebfef74b411ab421c3b",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 268352,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "1de13c29-c815-48ef-a7cf-988933a239f0",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndvi_before",
+      "media_type": "image/png",
+      "sha256": "398ee879bf57acccccc341bfb09751ddd0dd33e9320b36832a4bfac6334c5ac7",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 259723,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "44688aa9-ee9d-441b-b24e-6b04fbdc5122",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndvi_difference",
+      "media_type": "image/png",
+      "sha256": "3676a8f7a2173b1606411fdbdcc882cea5ef43a64fd538e4522e1756572f3958",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 296816,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "a4d1d616-e119-44c2-98f3-a37b495fd5dd",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndwi_after",
+      "media_type": "image/png",
+      "sha256": "c11e4323c73028987d833fb352ae000adecd3b50e5008caecd16326fa4458604",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 254447,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "d67a89b8-c4b3-4bf2-a881-def4faec5fc5",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndwi_before",
+      "media_type": "image/png",
+      "sha256": "d7e26f2131c61341716ea97e1b07c2921537a079438e0e0ce6d20785daca32e2",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 248460,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "4640d194-cd9a-4d90-9ffd-f6d54840662d",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "index_ndwi_difference",
+      "media_type": "image/png",
+      "sha256": "de5c0081167b1f2075e034f90a0f98d6b13b31887bccaed94f8d32674cddf453",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 307150,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    },
+    {
+      "id": "6f7cdb63-834e-4018-a6ac-eea3d5040b11",
+      "comparison_run_id": "d83ac8aa-9854-4979-93e4-9573befd45f9",
+      "artifact_type": "valid_pixel_mask",
+      "media_type": "image/png",
+      "sha256": "22fab3d39a05c4a04b572cf396eb8c9dc343a340186be3bc4ef8d1b3bc657ca8",
+      "width": 501,
+      "height": 655,
+      "file_size_bytes": 7807,
+      "created_at": "2026-08-23T13:06:07.408724Z"
+    }
+  ]
+}

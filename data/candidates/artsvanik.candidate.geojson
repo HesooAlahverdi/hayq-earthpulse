@@ -1,0 +1,180 @@
+{
+  "type": "FeatureCollection",
+  "_status": "CANDIDATE FOR REVIEW - NOT YET IMPORTED. See docs/research/artsvanik-source-review.md and data/candidates/artsvanik.validation.json before any import attempt.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [46.460532, 39.212288]
+      },
+      "properties": {
+        "name": "Artsvanik Tailings Storage Facility",
+        "slug": "artsvanik-tailings-storage-facility",
+        "site_type": "tailings_facility",
+        "operational_status": "active",
+        "marz": "Syunik",
+        "municipality": "Kapan",
+        "data_quality": "provisional",
+        "is_demo": false,
+        "source_name": "Armenia: Strategic Mineral Sector Sustainability Assessment (The World Bank, 2016); ZCMC Sustainability Report 2024",
+        "source_url": "https://www.eiti.am/file_manager/Useful%20materials/StrategicEng.pdf",
+
+        "_candidate_metadata": {
+          "review_document": "docs/research/artsvanik-source-review.md",
+          "review_status": "provisional -- not verified; see docs/verification-workflow.md",
+
+          "alternative_names": [
+            "ARTSVANIK TSF",
+            "Artsvanik tailings dam",
+            "Artsvanik Tailings Storage Facility"
+          ],
+          "distinct_from": "A separate, smaller, closed (2004-2008) facility described in the same source as 'Artsvanik's area' (Kapan ore) must not be conflated with this active facility -- see source review section 2.1.",
+
+          "operator": {
+            "value": "Zangezur Copper Molybdenum Combine CJSC (ZCMC)",
+            "citations": [
+              { "source": "strategic-mineral-sustainability-assessment", "page": "114-119" },
+              { "source": "zcmc-sustainability-report-2024", "page": "pp.120-121 (PDF pages 61)" },
+              { "source": "zcmc-tailings-facility-page", "page": "full page" }
+            ]
+          },
+
+          "operational_status_claim": {
+            "value": "active / operational (tailings currently transported to the facility)",
+            "citations": [
+              { "source": "strategic-mineral-sustainability-assessment", "page": "87 (Table 8.2)" },
+              { "source": "zcmc-tailings-facility-page", "page": "full page" }
+            ]
+          },
+
+          "commissioning_year": {
+            "value": 1977,
+            "citation": { "source": "zcmc-sustainability-report-2024", "page": "pp.120-121 (PDF page 61)" },
+            "quote": "this facility has been in operation since 1977"
+          },
+
+          "reported_capacity": [
+            {
+              "value_m3": 310000000,
+              "label": "original design capacity, as reported 2016",
+              "citation": { "source": "strategic-mineral-sustainability-assessment", "page": "117 (table: p.87)" }
+            },
+            {
+              "value_m3": 377000000,
+              "label": "initial design capacity, as reported 2024 by the operator",
+              "citation": { "source": "zcmc-sustainability-report-2024", "page": "pp.120-121 (PDF page 61)" }
+            },
+            {
+              "value_m3": 325000000,
+              "label": "approved operational limit, as reported 2024 by the operator",
+              "citation": { "source": "zcmc-sustainability-report-2024", "page": "pp.120-121 (PDF page 61)" }
+            }
+          ],
+
+          "reported_stored_volume": {
+            "value_m3": 270000000,
+            "reporting_date": "2014-01-01",
+            "note": "Most recent figure found in either source; no 2024/2025/2026 stored-volume figure was located.",
+            "citation": { "source": "strategic-mineral-sustainability-assessment", "page": "87 (Table 8.2)" }
+          },
+
+          "nearby_river": {
+            "value": "River Okhtar, also referred to as the River Artsvanik (decant discharge point); the Achanan River is separately named as the receiving water for TSF pond wastewater discharge",
+            "citations": [
+              { "source": "strategic-mineral-sustainability-assessment", "page": "117" },
+              { "source": "zcmc-sustainability-report-2024", "page": "pp.114-115, pp.120-121, pp.158-159" }
+            ]
+          },
+
+          "nearby_communities": {
+            "value": "Village of Syunik (immediately below the dam's lower slope); Kapan community (~5 km, direction stated as northeast); Artsvanik village (the facility's namesake, ~5.6 km north of the dam toe per this review's own calculation)",
+            "citations": [
+              { "source": "strategic-mineral-sustainability-assessment", "page": "117" },
+              { "source": "zcmc-sustainability-report-2024", "page": "pp.120-121 (PDF page 61)" },
+              { "source": "zcmc-tailings-facility-page", "page": "full page" }
+            ]
+          },
+
+          "coordinate_investigation": {
+            "original_text": "Dam toe (approximate) 626094.00 m E, 4341351.00 m N, (UTM Zone 38S)",
+            "original_source_citation": { "source": "strategic-mineral-sustainability-assessment", "page": "115" },
+            "original_easting_m": 626094.00,
+            "original_northing_m": 4341351.00,
+            "original_crs_label_as_written": "UTM Zone 38S",
+            "interpretation_selected": {
+              "epsg": "EPSG:32638",
+              "label": "WGS84 / UTM zone 38N",
+              "reasoning": "Armenia lies entirely in the northern hemisphere within UTM zone 38. The source's 'S' suffix is interpreted as the MGRS latitude-band letter for 32N-40N (which covers Armenia), not a hemisphere flag -- a common and well-documented ambiguity in how field engineers write UTM coordinates. See docs/research/artsvanik-source-review.md section 3 for full reasoning and rejected alternatives.",
+              "result_lon": 46.460532,
+              "result_lat": 39.212288
+            },
+            "interpretations_rejected": [
+              {
+                "epsg": "EPSG:32738",
+                "label": "WGS84 / UTM zone 38S (literal southern hemisphere)",
+                "result_lon": 46.799586,
+                "result_lat": -51.065497,
+                "rejected_because": "Lands in the Southern Ocean, far from any land mass -- not near Armenia."
+              },
+              {
+                "epsg": "EPSG:32637",
+                "label": "WGS84 / UTM zone 37N (adjacent-zone check)",
+                "result_lon": 40.4605,
+                "result_lat": 39.2123,
+                "rejected_because": "Eastern Turkey, ~400 km from Armenia's mining region."
+              },
+              {
+                "epsg": "EPSG:32639",
+                "label": "WGS84 / UTM zone 39N (adjacent-zone check)",
+                "result_lon": 52.4605,
+                "result_lat": 39.2123,
+                "rejected_because": "Turkmenistan/Iran border area, far from Armenia."
+              }
+            ],
+            "independent_cross_checks": [
+              { "reference_point": "Kajaran (OSM)", "distance_km": 27.23, "bearing_deg": 75, "matches_source_claim": "'roughly 27 kilometers straight-line' -- ZCMC Sustainability Report 2024, pp.12-13" },
+              { "reference_point": "Syunik village (OSM)", "distance_km": 0.97, "bearing_deg": 328, "matches_source_claim": "'lies directly above the village of Syunik' -- Strategic Assessment, p.117" },
+              { "reference_point": "Kapan (OSM)", "distance_km": 5.32, "bearing_deg": 90, "matches_source_claim": "'about 5 kilometers northeast of Kapan' -- ZCMC Sustainability Report 2024, pp.120-121 (distance matches closely; bearing is approximate, see open item in source review section 6)" },
+              { "reference_point": "Artsvanik village (OSM)", "distance_km": 5.60, "bearing_deg": 192, "matches_source_claim": "facility named after, but geographically distinct from, the village it sits south of" }
+            ],
+            "cross_check_data_provider": "OpenStreetMap via Nominatim (nominatim.openstreetmap.org), ODbL 1.0, retrieved 2026-08-22 by direct API query with a descriptive User-Agent, one request per second per usage policy",
+            "visual_cross_check": "The original source document (Strategic Assessment, p.115) embeds its own labelled Google Earth image of this location, showing the tailings pond, dam wall, decant discharge point, and the villages of Achanan and Syunik in matching relative positions. Rendered locally from the archived PDF; see docs/research/archive/strategic-assessment-p115-artsvanik-location-image.png. No new Google Maps/Earth lookup was performed for this review."
+          },
+
+          "supporting_sources": [
+            {
+              "id": "strategic-mineral-sustainability-assessment",
+              "title": "Armenia: Strategic Mineral Sector Sustainability Assessment",
+              "publisher": "The World Bank",
+              "date": "2016-04",
+              "url": "https://www.eiti.am/file_manager/Useful%20materials/StrategicEng.pdf",
+              "archived_copy": "docs/research/archive/strategic-mineral-sustainability-assessment.pdf",
+              "sha256": "1efacfea84fa28eb121fe5abde31ba9325a3bde8d1a101be913c67367cb6e680",
+              "retrieved_at": "2026-08-22"
+            },
+            {
+              "id": "zcmc-sustainability-report-2024",
+              "title": "Sustainability Report 2024",
+              "publisher": "Zangezur Copper Molybdenum Combine CJSC",
+              "date": "2024",
+              "url": "https://www.zcmc.am/upload/iblock/4fd/egp4n70vh2z522dgh1qc4zp6vpx5qga0/Sustainability_report_2024_eng.pdf",
+              "archived_copy": "docs/research/archive/zcmc-sustainability-report-2024.pdf",
+              "sha256": "22fad3a5e411552b451aaf8a6d0304967004bf43616142619e60b200fa084d13",
+              "retrieved_at": "2026-08-22"
+            },
+            {
+              "id": "zcmc-tailings-facility-page",
+              "title": "Tailings facility (gallery page)",
+              "publisher": "Zangezur Copper Molybdenum Combine CJSC",
+              "url": "https://www.zcmc.am/en/gallery/tailings-facility",
+              "archived_copy": "docs/research/archive/zcmc-tailings-facility-page.html",
+              "sha256": "1094dd8769d080e5034f9ca3cde6ecb677667750ee5f66c89dd0230fa144e999",
+              "retrieved_at": "2026-08-22"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

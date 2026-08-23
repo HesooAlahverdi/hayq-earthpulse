@@ -1,0 +1,109 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "S2A_MSIL2A_20260810T073621_N0511_R092_T38TML_20260810T101210",
+      "collection": "sentinel-2-l2a",
+      "bbox": [46.35, 39.10, 46.57, 39.32],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [46.35, 39.10],
+            [46.57, 39.10],
+            [46.57, 39.32],
+            [46.35, 39.32],
+            [46.35, 39.10]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-08-10T07:36:21Z",
+        "platform": "sentinel-2a",
+        "constellation": "sentinel-2",
+        "eo:cloud_cover": 12.4,
+        "sat:orbit_state": "descending",
+        "sat:relative_orbit": 92,
+        "processing:level": "L2A"
+      },
+      "assets": {
+        "B04": {
+          "href": "https://example-provider.test/assets/S2A_.../B04.jp2",
+          "type": "image/jp2",
+          "title": "Band 4 (red)",
+          "roles": ["data"]
+        },
+        "B08": {
+          "href": "https://example-provider.test/assets/S2A_.../B08.jp2",
+          "type": "image/jp2",
+          "title": "Band 8 (NIR)",
+          "roles": ["data"]
+        },
+        "thumbnail": {
+          "href": "https://example-provider.test/assets/S2A_.../thumbnail.jpg",
+          "type": "image/jpeg",
+          "roles": ["thumbnail"]
+        }
+      },
+      "links": [
+        {
+          "rel": "self",
+          "href": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260810T073621_N0511_R092_T38TML_20260810T101210"
+        }
+      ]
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "S2B_MSIL2A_20260815T073619_N0511_R092_T38TML_20260815T095302",
+      "collection": "sentinel-2-l2a",
+      "bbox": [46.35, 39.10, 46.57, 39.32],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [46.35, 39.10],
+            [46.57, 39.10],
+            [46.57, 39.32],
+            [46.35, 39.32],
+            [46.35, 39.10]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-08-15T07:36:19Z",
+        "platform": "sentinel-2b",
+        "constellation": "sentinel-2",
+        "eo:cloud_cover": 3.1,
+        "sat:orbit_state": "descending",
+        "sat:relative_orbit": 92,
+        "processing:level": "L2A"
+      },
+      "assets": {
+        "B04": {
+          "href": "https://example-provider.test/assets/S2B_.../B04.jp2",
+          "type": "image/jp2",
+          "title": "Band 4 (red)",
+          "roles": ["data"]
+        },
+        "B08": {
+          "href": "https://example-provider.test/assets/S2B_.../B08.jp2",
+          "type": "image/jp2",
+          "title": "Band 8 (NIR)",
+          "roles": ["data"]
+        }
+      },
+      "links": [
+        {
+          "rel": "self",
+          "href": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260815T073619_N0511_R092_T38TML_20260815T095302"
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "numberMatched": 2,
+  "numberReturned": 2
+}
